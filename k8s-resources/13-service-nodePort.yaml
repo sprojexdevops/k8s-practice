@@ -13,4 +13,4 @@ spec:
     protocol: TCP
     port: 80 # service port
     targetPort: 80 # container port, can also use name if the container port has a name in the target pod definition
-    # nodePort: 30001   # 30000 to 32767
+    # nodePort: 30001   # optional -- 30000 to 32767
